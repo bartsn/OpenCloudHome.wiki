@@ -19,6 +19,13 @@ De wijze van fix volgens AI werkt niet. Meldingen dat de configuratie corrupt, z
 
 Dat lijkt te werken: er volgen meldingen dat de versie van Traefik van v2 naar v3 wordt opgekrikt.
 
+# OpenCloud zonder DNS
+
+Dat gaat niet lekker. 
+Google AI antwoord:
+<img width="642" height="788" alt="image" src="https://github.com/user-attachments/assets/e22f4431-6152-4e46-a80f-04a0f9998576" />
+
+
 
 
 
