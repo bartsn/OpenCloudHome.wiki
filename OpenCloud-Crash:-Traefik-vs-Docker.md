@@ -25,6 +25,10 @@ Dat gaat niet lekker.
 Google AI antwoord:
 <img width="642" height="788" alt="image" src="https://github.com/user-attachments/assets/e22f4431-6152-4e46-a80f-04a0f9998576" />
 
+Opm: laatste stuk configuratie valt ervan af, die is:
+`mkcert -cert-file certs/opencloud.test.crt -key-file certs/opencloud.test.key "cloud.localhost" "collabora.localhost" "traefik.localhost"`
+
+
 
 
 
