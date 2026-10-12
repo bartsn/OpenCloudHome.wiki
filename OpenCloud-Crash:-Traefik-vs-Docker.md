@@ -28,6 +28,14 @@ Google AI antwoord:
 Opm: laatste stuk configuratie valt ervan af, die is:
 `mkcert -cert-file certs/opencloud.test.crt -key-file certs/opencloud.test.key "cloud.localhost" "collabora.localhost" "traefik.localhost"`
 
+## uitvoering van bovenstaande
+Zie hieronder staand voor de uitvoering van het eerste commando:
+<img width="808" height="365" alt="image" src="https://github.com/user-attachments/assets/68fb0721-95d0-4fdb-a527-ac6926083791" />
+
+Zie hieronder voor de uit het tweede commando:
+<img width="818" height="338" alt="image" src="https://github.com/user-attachments/assets/3fc1ff34-90c3-43b4-9857-45d961bd77fc" />
+
+
 
 
 
