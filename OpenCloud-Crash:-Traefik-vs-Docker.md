@@ -35,6 +35,8 @@ Zie hieronder staand voor de uitvoering van het eerste commando:
 Zie hieronder voor de uit het tweede commando:
 <img width="818" height="338" alt="image" src="https://github.com/user-attachments/assets/3fc1ff34-90c3-43b4-9857-45d961bd77fc" />
 
+Bovenstaande werkt bijna, zo lijkt, alleen zit er nog een oude verwijzing naar hopto in. Die moet ik er uit zien te krijgen.
+
 
 
 
