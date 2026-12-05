@@ -10,7 +10,7 @@ Tijdens opstarten van de "opencloud docker", via docker compose, verschijnt de v
 
 # Onderzoek
 
-Googlen op vooral [het eerste stuk] (https://www.google.com/search?client=firefox-b-d&hs=DGnB&sca_esv=3d29df6f18e7399b&sxsrf=AKL5yDiv2-_dlsyaTxBWsJFtU1QWKsUtlw:1796476565647&q=Opencloud+%22+The+service+account+id+has+not+been+configured+for+sharing.+Make+sure+your+/etc/opencloud+config+contains+the+proper+values+(%22&source=lnms&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8YMop1qWXKXLVBfyRbBalsWC4ZkmwBNhG79JoV6H2zUXymzPztmuc2CM59za9vp6zSvIMpx-L0Awo7sE9Q2yjnBYv8Hyl-q3UHREqbyr1vjopuGMieLQCQVeOhV2tMQ7FvjLWjqyRuSom__8aVJpp-pCg_6Zi8kZWWEZ86wO838Qmrwat&sa=X&ved=2ahUKEwjyiqvcrLyYAxWVJHMDHWB_K00Q0pQJegQIEhAB&biw=1495&bih=802&dpr=1.25) van bovenstaande melding geeft een aantal interessante treffers:
+Googlen op vooral [het eerste stuk](https://www.google.com/search?client=firefox-b-d&hs=DGnB&sca_esv=3d29df6f18e7399b&sxsrf=AKL5yDiv2-_dlsyaTxBWsJFtU1QWKsUtlw:1796476565647&q=Opencloud+%22+The+service+account+id+has+not+been+configured+for+sharing.+Make+sure+your+/etc/opencloud+config+contains+the+proper+values+(%22&source=lnms&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8YMop1qWXKXLVBfyRbBalsWC4ZkmwBNhG79JoV6H2zUXymzPztmuc2CM59za9vp6zSvIMpx-L0Awo7sE9Q2yjnBYv8Hyl-q3UHREqbyr1vjopuGMieLQCQVeOhV2tMQ7FvjLWjqyRuSom__8aVJpp-pCg_6Zi8kZWWEZ86wO838Qmrwat&sa=X&ved=2ahUKEwjyiqvcrLyYAxWVJHMDHWB_K00Q0pQJegQIEhAB&biw=1495&bih=802&dpr=1.25) van bovenstaande melding geeft een aantal interessante treffers:
 
 * https://www.reddit.com/r/opencloud/comments/1twe1jv/updating_to_700_error/
 
