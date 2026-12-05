@@ -18,4 +18,11 @@ Googlen op vooral het eerste stuk van bovenstaande melding geeft een aantal inte
 
 * https://forums.unraid.net/topic/187978-support-mcreekmore-opencloud-deprecated/page/6/
 
+* https://github.com/truenas/apps/issues/5027
+
+De uiteindelijke fix
+Na wat geklier is het gelukt. Hoe:
+1. Het vinden van de juiste locatie configuratie bestand. De juiste locatie: /mnt/data/opencloud/config/opencloud.yaml. Toelichting: het vervelende is dat, opencloud.yaml, op een aantal locaties staat. Nog vervelender is dat die al die files ook qua inhoud op elkaar lijken. Per ongeluk zie een log melding waarin ook het hele pad van het configuratie bestand staat.
+2. In deze [link](https://github.com/truenas/apps/issues/5027) staat de oplossing. Het bleek dat mijn config file inderdaad info mistte
+3. Opnieuw opstarten en de boel werkt weer!
 
